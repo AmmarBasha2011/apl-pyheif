@@ -1,20 +1,20 @@
 {
-  "name": "pyheif",
-  "package": "pyheif",
-  "version": "1.0.0",
-  "title": "مكتبة pyheif — مكتبة pyheif للغة APL للغة APL",
-  "description": "مكتبة pyheif للغة APL. كلمات عربية للغة APL تلف حزمة pyheif.",
-  "entry": "pyheif_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyheif"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyheif"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyheif"
+ "name": "pyheif",
+ "package": "pyheif",
+ "version": "1.0.0",
+ "title": "مكتبة pyheif للغة APL",
+ "description": "مكتبة pyheif للغة APL. كلمات عربية للغة APL تلف حزمة pyheif.",
+ "entry": "pyheif_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyheif"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyheif"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyheif"
 }
