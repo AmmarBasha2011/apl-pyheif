@@ -3,7 +3,7 @@
  "package": "pyheif",
  "version": "1.0.0",
  "title": "مكتبة pyheif للغة APL",
- "description": "مكتبة pyheif للغة APL. كلمات عربية للغة APL تلف حزمة pyheif.",
+ "description": "قراءة صور HEIF وتحويلها بأسماء عربية: التحويلات والكتابة.",
  "entry": "pyheif_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
